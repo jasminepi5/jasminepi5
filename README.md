@@ -53,3 +53,5 @@ I mainly build web and mobile apps, mostly with TypeScript/JavaScript, Kotlin an
 <!-- Via: https://github.com/stats-organization/github-stats-extended -->
 
 [![Jasmine's GitHub stats](https://github-stats-extended.vercel.app/api?username=jasminepi5)](https://github.com/stats-organization/github-stats-extended)
+
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jasminepi5)](https://github.com/stats-organization/github-stats-extended)
